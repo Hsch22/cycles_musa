@@ -1,0 +1,16 @@
+*.mubin
+*.o
+*.so
+*.so.*
+*.png
+!assets/*.png
+*.bmp
+*.exr
+*.mudmp
+__pycache__/
+build/
+out/
+parity_*/
+bench/
+bench_opt/
+.DS_Store

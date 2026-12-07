@@ -1,0 +1,26 @@
+{
+  "raw": {
+    "psnr_db": 36.453,
+    "mae": 0.001777,
+    "max_diff": 0.658824,
+    "mean_cpu": 0.33713,
+    "mean_gpu": 0.33712
+  },
+  "denoised": {
+    "psnr_db": 52.062,
+    "mae": 0.00074,
+    "max_diff": 0.12549,
+    "mean_cpu": 0.35649,
+    "mean_gpu": 0.35647
+  },
+  "indexob": {
+    "total_pixels": 230400,
+    "exact_int_pixels": 230399,
+    "exact_int_pct": 99.999566,
+    "exact_f32_pixels": 230399,
+    "exact_f32_pct": 99.999566,
+    "cpu_nonzero_pixels": 3957,
+    "gpu_nonzero_pixels": 3956,
+    "mismatch_pixels": 1
+  }
+}

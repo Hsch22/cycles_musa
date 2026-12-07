@@ -1,0 +1,16 @@
+{
+  "raw": {
+    "psnr_db": 100.506,
+    "mae": 0.0,
+    "max_diff": 0.003922,
+    "mean_cpu": 0.26635,
+    "mean_gpu": 0.26635
+  },
+  "denoised": {
+    "psnr_db": 93.517,
+    "mae": 0.0,
+    "max_diff": 0.003922,
+    "mean_cpu": 0.26634,
+    "mean_gpu": 0.26634
+  }
+}
