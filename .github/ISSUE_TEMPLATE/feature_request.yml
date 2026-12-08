@@ -1,0 +1,11 @@
+name: Feature Request / Question
+description: Suggest new Blender/MUSA version support, optimizations, or ask usage questions.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary & Motivation
+      description: Describe the target Blender/MUSA version, scene profile, or question.
+    validations:
+      required: true

@@ -1,0 +1,26 @@
+name: Bug Report
+description: Report a Cycles MUSA kernel build, shim, or rendering parity issue.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Please avoid posting private cluster IPs, hostnames, credentials, or internal asset paths in public issues."
+  - type: textarea
+    id: env
+    attributes:
+      label: Environment
+      description: GPU model, MUSA driver/SDK version, Blender version, and build profile (optimized / general / full).
+      placeholder: |
+        - GPU: MTT S5000 (mp_31, 80 GiB)
+        - MUSA Driver / mcc: 5.2.0-server / 5.2.0
+        - Blender: 4.5.3 LTS (or 5.1.2)
+        - Build profile: optimized / general
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction Steps & Logs
+      description: Exact command (ideally with CYCLES_MUSA_SHIM_SYNC=1 CYCLES_MUSA_SHIM_DEBUG=1) and error output.
+    validations:
+      required: true

@@ -250,10 +250,21 @@ python3 scripts/bench_multiprocess.py \
 
 ---
 
+## Tested Platform & Limitations
+
+- **Verified Stack**: Moore Threads **MTT S5000 (`mp_31`, 60 MPs, 80 GiB)**, **MUSA `5.2.0-server` / `mcc 5.2.0`**, official Linux x86_64 binaries for **Blender `4.5.3 LTS`** and **`5.1.2`**. MUSA `5.3.0` has not yet been validated.
+- **Hardware Ray-Tracing Scope**: MTT S5000 is a data-center compute GPU without dedicated hardware RT cores (comparable in architecture role to NVIDIA H100/A100 CUDA backends rather than RTX OptiX). `cycles_musa` executes software BVH2 Wavefront path tracing on general SIMT compute cores and leverages the 80 GiB VRAM budget for single-GPU multi-process concurrency.
+- **Profile Trade-Offs**: `PROFILE=optimized` is tuned for maximum speed on surface/shadow workloads without volume rendering; arbitrary scenes with full SVM nodes, volumes, or deep BVH trees should use `PROFILE=general` or `PROFILE=full`.
+
+---
+
 ## Repository Layout
 
 ```text
 cycles_musa/
+├── LICENSE                       # Apache-2.0
+├── NOTICE                        # Attribution & non-redistribution notice
+├── .github/                      # CI workflow & issue templates
 ├── assets/                       # Publication-style README figures (architecture, benchmarks, scaling, parity)
 ├── kernel_musa/                  # MUSA device megakernel wrapper over Blender 4.5.3 / 5.1.x Cycles source
 │   ├── compat.h                  #   Qualifiers, warp mask lane-0 guard, fast math, 4.5/5.1 texture helpers
@@ -276,4 +287,4 @@ cycles_musa/
 
 ## License
 
-Apache License 2.0 — see [LICENSE](LICENSE).
+Apache License 2.0 — see [LICENSE](LICENSE) and [NOTICE](NOTICE).

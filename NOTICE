@@ -1,0 +1,12 @@
+Cycles MUSA (cycles_musa)
+Copyright 2026 EvoPhys-AI / Cycles MUSA Contributors
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-Party & Dependency Notices:
+- This repository contains ONLY original MUSA kernel wrappers, compiler overlay
+  patches, build/benchmark scripts, and the CUDA-to-MUSA Driver API shim.
+- This repository does NOT redistribute official Blender binaries, Blender
+  Cycles source code (Apache-2.0 / GPL-2.0-or-later upstream), or the Moore
+  Threads MUSA Driver / MUSA SDK. Users obtain official Blender and MUSA
+  packages separately and build the local .mubin overlay on their own host.
